@@ -1,0 +1,87 @@
+body {
+  background-image: url("https://images.unsplash.com/photo-1517694712202-14dd9538aa97");
+  background-size: cover;
+  background-position: center;
+  font-family: "Poppins", sans-serif;
+  color: #fff;
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-container {
+  background: rgba(0, 0, 0, 0.6);
+  max-width: 500px;
+  margin: 80px auto;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ffcc70;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+input {
+  width: 70%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #ffb703;
+  color: #222;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ffd166;
+}
+
+.todo-list {
+  margin-top: 25px;
+  list-style: none;
+  padding: 0;
+}
+
+.todo-item {
+  background: rgba(255, 255, 255, 0.1);
+  margin: 10px 0;
+  padding: 10px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.actions button {
+  margin-left: 8px;
+}
+
+.edit-btn {
+  background-color: #06d6a0;
+}
+
+.delete-btn {
+  background-color: #ef476f;
+}
+
+.empty {
+  font-style: italic;
+  opacity: 0.8;
+}
